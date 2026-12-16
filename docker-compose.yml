@@ -17,5 +17,5 @@ services:
     environment:
       POSTGRES_PASSWORD: pg_password
     volumes:
-      - ./data/database:/var/lib/postgresql/data
+      - ./data/database:/var/lib/postgresql
     restart: always
