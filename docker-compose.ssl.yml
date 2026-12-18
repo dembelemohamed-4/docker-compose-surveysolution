@@ -12,7 +12,7 @@ services:
       - "traefik.http.services.hq.loadbalancer.passhostheader=true"
 
   traefik:
-    image: "traefik:v2.3"
+    image: "traefik:v3"
     command:
       - "--providers.docker=true"
       - "--providers.docker.exposedbydefault=false"
